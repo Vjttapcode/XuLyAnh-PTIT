@@ -4,6 +4,13 @@
 Script kiểm tra cài đặt StarDist
 Chạy script này để kiểm tra xem môi trường đã được cài đặt đúng chưa
 """
+import sys
+import io
+
+# Fix encoding for Windows console
+if sys.platform == 'win32':
+    sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
+    sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding='utf-8')
 
 print("=" * 60)
 print("KIỂM TRA CÀI ĐẶT STARdist")
@@ -11,7 +18,6 @@ print("=" * 60)
 
 # Kiểm tra Python version
 print("\n1. Kiểm tra phiên bản Python...")
-import sys
 python_version = sys.version_info
 print(f"   Python {python_version.major}.{python_version.minor}.{python_version.micro}")
 if python_version.major < 3 or (python_version.major == 3 and python_version.minor < 6):

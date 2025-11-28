@@ -1,0 +1,34 @@
+BÁO CÁO ĐÁNH GIÁ TỶ LỆ PHÁT HIỆN ĐỐI TƯỢNG
+======================================================================
+
+THỐNG KÊ CƠ BẢN
+----------------------------------------------------------------------
+Tổng số frames phân tích: 886
+Tổng số đối tượng được phát hiện: 119959
+Số đối tượng trung bình mỗi frame: 135.39
+Số đối tượng median: 136.0
+Độ lệch chuẩn: 14.42
+Tối thiểu: 97 đối tượng
+Tối đa: 172 đối tượng
+Percentile 25%: 124.0
+Percentile 75%: 146.0
+Tỷ lệ frames có phát hiện đối tượng: 100.0%
+
+PHÂN LOẠI CHẤT LƯỢNG
+----------------------------------------------------------------------
+Không phát hiện     :    0 frames (  0.0%)
+Thấp                :  151 frames ( 17.0%)
+Trung bình          :  291 frames ( 32.8%)
+Tốt                 :  278 frames ( 31.4%)
+Rất tốt             :  166 frames ( 18.7%)
+
+ĐÁNH GIÁ TỔNG THỂ
+----------------------------------------------------------------------
+✅ Tỷ lệ phát hiện                  : 100.0%     (Rất tốt)
+✅ Số đối tượng trung bình          : 135.4      (Rất tốt)
+✅ Độ ổn định                       : CV=0.11    (Rất ổn định)
+✅ Tỷ lệ frames chất lượng tốt      : 50.1%      (Tốt)
+
+ĐIỂM TỔNG THỂ: 82.9/100
+
+KẾT LUẬN: Tỷ lệ phát hiện RẤT CAO! Mô hình hoạt động xuất sắc.
